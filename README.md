@@ -27,6 +27,11 @@ A dual-issue, 4-stage processor that synthesizes at 292 MHz with an average CPI 
 
 ## In Progress
 
+### LC2K Processor Simulator
+`React Flow` `C++` `Verilator`
+- **Now:** building simple C++ harness and memory model for LC2K Processor project from EECS 470
+- **Planned:** allow step-by-step replay, display transaction of data via arrows
+
 ### RISC-Y: RISC-V Processor
 `SystemVerilog` `RV32I` `Verilator`
 - **Now:** building and testing single-cycle processor
