@@ -1,6 +1,6 @@
 # A. Zohra Younus
 
-Computer Science at the University of Michigan, minor in Electrical Engineering. I like making stuff.
+Computer Science student at the University of Michigan, minor in Electrical Engineering. I like making stuff.
 
 ## Finished Projects
 
