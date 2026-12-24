@@ -20,17 +20,17 @@ A dual-issue, 4-stage processor that synthesizes at 292 MHz with an average CPI 
 - 3 window issuing of 2 instructions from micro-op queue
 - Data cache in EX stage to reduce memory latency
 
+### LC2K Processor Simulator
+`React Flow` `C++` `Verilator`
+- Supports animated walkthrough of any lc2k program (JSON trace output) on the ooo LC2K processor
+- Translated verilog testbench and memory module into C++ harness
+
 ### Games
 `Unity` `C#`
 - **[Gloop](https://flamingpineapple.itch.io/gloop):** a 2D slime puzzle platformer (team project, EECS 494). I built the checkpoints and dynamic lighting, and designed most levels.
 - **File Not Found:** an RPG adventure with Wolverine Soft Studio. I built some weapons, upgrades, and an in-editor debugger window.
 
 ## In Progress
-
-### LC2K Processor Simulator
-`React Flow` `C++` `Verilator`
-- **Now:** building simple C++ harness and memory model for LC2K Processor project from EECS 470
-- **Planned:** allow step-by-step replay, display transaction of data via arrows
 
 ### RISC-Y: RISC-V Processor
 `SystemVerilog` `RV32I` `Verilator`
