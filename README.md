@@ -37,7 +37,7 @@ A dual-issue, 4-stage processor that synthesizes at 292 MHz with an average CPI 
 - **Now:** building and testing single-cycle processor
 - **Planned:** dual-issue, out-of-order execution with register renaming, a load/store queue, and checkpoint/rollback for mispredicted branches
 
-### Verilog Linter Extension
+### VeriNetCatcher: Verilog Linter Extension
 `TypeScript` `VSCode Extension`
 - Catches implicit nets before they become hard-to-find bugs
 
